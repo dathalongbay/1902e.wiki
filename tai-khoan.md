@@ -3,3 +3,9 @@
 ### us-cdbr-iron-east-02.cleardb.net
 ### Username:	bdd252eb6eca01
 ### Password:	9ccc055a
+thai 1902e
+mysql://b9b66d73523636:9bb41d4c@us-cdbr-iron-east-02.cleardb.net/heroku_f21a3d2c3df9a6f?reconnect=true
+us-cdbr-iron-east-02.cleardb.net
+Access Credentials
+Username:	b9b66d73523636
+Password:	9bb41d4c (Reset)
